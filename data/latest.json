@@ -1,285 +1,147 @@
 {
   "schema_version": 1,
   "account": "CUTIE_STREET_",
-  "status": "partial",
-  "generated_at": "2026-11-21T07:21:00.291547+09:00",
-  "window_start": "2026-11-20T07:00:00+09:00",
-  "window_end": "2026-11-21T07:00:00+09:00",
+  "status": "success",
+  "generated_at": "2026-12-08T20:33:01.677715+09:00",
+  "window_start": "2026-12-07T07:00:00+09:00",
+  "window_end": "2026-12-08T07:00:00+09:00",
   "source": "rolling_playwright_public_profile_snapshots",
-  "count": 17,
-  "warnings": [
-    {
-      "type": "possible_gap",
-      "detected_at": "2026-11-20T22:50:23.624106+09:00",
-      "visible_non_pinned_count": 258,
-      "raw_article_count": 12,
-      "public_item_limit_assumption": 5,
-      "message": "The visible posts had no overlap with the archive; more than the publicly visible number of posts may have appeared since the prior snapshot."
-    }
-  ],
+  "count": 10,
+  "warnings": [],
   "tweets": [
     {
-      "id": "2123551906878636497",
+      "id": "2129712490858623468",
       "author": "CUTIE_STREET_",
-      "created_at": "2026-11-19T23:00:02.943Z",
-      "text": "【本日開催】オンラインサイン会&ビンゴ受付中\n\n11/20(金)12:00〜\nCUTIE STREET 1st アルバム『CUTIE LAND』発売記念 \nオンラインサイン会\n@ CUTIE STREET YouTube\n\n今回は『ロゼッタ衣装』で登場します\n\n▼二次ビンゴ販売はこちら\n\nhttps://\nsukisuki-shop.com/goods/65000000\n05618\n…\n期間: 〜11/20(金)12:00",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXfRgbva8AAKCRt?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123551906878636497",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123559446144295024",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-19T23:30:00.444Z",
-      "text": "【本日放送】 #さんまのまんま \n\n11/20(金) 21:00〜22:52\n関西テレビ「さんまのまんま 秋のさんまはしゃべりごろSP」\n\n明石家さんまさんとの初共演\n奇跡のダンスコラボも\n\nぜひ、ご覧ください\n\n▼番組HP\n\nhttps://\nktv.jp/mamma/\n\n#CUTIESTREET #きゅーすと",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXfWSi-bEAAASVE?format=jpg&name=900x900"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123559446144295024",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123582096795210041",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T01:00:00.780Z",
-      "text": "本日 #アニポケ 放送\n\n本日11/20(金)よる6:55~\nテレビアニメ「ポケットモンスター」\n\n#CUTIESTREET 『キュートなキューたい』が\nテーマを務めるエンディング映像\n\nアニポケの配信を見る\n\nhttps://\ntver.jp/live/simul/le2\nctemerd?utm_medium=share\n…\n\n「キュートなキューたい」MVを見る\n\nhttps://\nyoutu.be/VQmdUnlNnds",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXfTnfXbkAEHnge?format=jpg&name=900x900"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123582096795210041",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123593726710948208",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T01:46:13.568Z",
-      "text": "【お知らせ】\n本日11/20(金)開催\nオンラインサイン会に関しまして、\n佐野愛花は体調不良のため大事をとって、\n欠席とさせていただきます。\n直前のお知らせとなり、申し訳ございません。\n\n振替の日程につきましては改めてお知らせ致します。\n\nご理解のほど、よろしくお願い申し上げます。",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXiFPRqaUAAYTWm?format=jpg&name=900x900"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123593726710948208",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123612313156800633",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T03:00:04.922Z",
-      "text": "桜庭遥花 生誕祭 FC先行受付開始\n\n1/29(金)\n『桜庭遥花 生誕祭 2027』\nSGCホール有明\n開場: 17:30   開演: 19:00\n\n▼詳細はこちら\n\nhttps://\ncutiestreet.asobisystem.com/news/detail/96\n701\n…\n期間: 〜11/29(日)23:59\n\nCUTIE STREET OFFICIAL",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXiMJIjbIAAL_EW?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123612313156800633",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123614216762630620",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T03:07:38.777Z",
-      "text": "オンラインサイン会 前半組START\n\n11/20(金)\nCUTIE STREET 1st アルバム『CUTIE LAND』発売記念 \nオンラインサイン会\n@ CUTIE STREET YouTube\n\n古澤里紗　板倉可奈\n川本笑瑠　真鍋凪咲\n\n▼配信はこちら\n\nhttps://\nyoutube.com/live/CNR9T8WhJ\nhc?si=lN2__K3HhmGUgHar\n…\n\n#CUTIESTREET #きゅーすと",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXiX36GaIAA1d2b?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123614216762630620",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123627087684833322",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T03:58:47.444Z",
-      "text": "アリーナツアー愛知公演DAY-1 グッズ会場受取受付スタート\n\n11/28(土)\n CUTIE STREET \nJAPAN ARENA TOUR 2026 -AUTUMN- \n『CUTIE LAND』 \nIGアリーナ\n\n愛知公演DAY-1 の会場受取(事前決済)受付が開始\n\n▼グッズ詳細(当日販売時間/一覧/事前決済受付など) \n\nhttps://\ncutiestreet.asobisystem.com/news/detail/95\n237\n…\n期間:",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXfSJQrbEAA6rZi?format=jpg&name=small",
-        "https://pbs.twimg.com/media/HXfSJQdacAA4nZ0?format=jpg&name=small"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123627087684833322",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123657598394319124",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T06:00:01.764Z",
-      "text": "#ASOBIEXPO HAWAII 2027 JTBオフィシャルFCツアー3次受付開始\n\n2027/3/8(月)\n『ASOBIEXPO HAWAII 2027 - Japanese Pop Culture Experience』\nTOM MOFFATT WAIKIKI SHELL(トム・モファット・ワイキキ・シェル)\n\n機材席開放に伴い\nVVIPコースが数量限定で追加募集開始\n\nさらに",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXi3KWIa0AA-FSD?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123657598394319124",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123663592201605233",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T06:23:50.799Z",
-      "text": "オンラインサイン会 後半組START\n\n11/20(金)\nCUTIE STREET 1st アルバム『CUTIE LAND』発売記念 \nオンラインサイン会\n@ CUTIE STREET YouTube\n\n増田彩乃　梅田みゆ\n桜庭遥花\n※佐野愛花は体調不良のため欠席させていただきます。\n\n▼配信はこちら\n\nhttps://\nyoutube.com/live/CNR9T8WhJ\nhc?si=lN2__K3HhmGUgHar\n…\n\n#CUTIESTREET",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXjEx7wbIAA4ePe?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123663592201605233",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123672697301270611",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T07:00:01.624Z",
-      "text": "【特別抽選会】大特典会 in 北海道\n\n11/23(月・祝)\n『大特典会 in 北海道』\nアクセスサッポロ\n\nCUTIE STREET 1st アルバム『CUTIE LAND』 \nご購入者を対象とした抽選会\nハズレなしの抽選会で、特典が必ず当たります！\n\n抽選景品\nS賞：TikTok撮影会（メンバー選択不可）",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXjK9EiaUAAV2Xd?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HXjK9EhaIAEUNlA?format=jpg&name=small",
-        "https://pbs.twimg.com/media/HXjK9EibYAAkpQa?format=jpg&name=small",
-        "https://pbs.twimg.com/media/HXjLzU8acAAz_8Y?format=jpg&name=small"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123672697301270611",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123699407896113565",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T08:46:09.926Z",
-      "text": "オンラインサイン会 終了\n\n11/20(金)\nCUTIE STREET 1st アルバム『CUTIE LAND』発売記念 \nオンラインサイン会\n@ CUTIE STREET YouTube\n\n前後半全ての配信が終了しました\nご視聴いただき、ありがとうございました\n\n▼アーカイブはこちら\n\nhttps://\nyoutube.com/live/CNR9T8WhJ\nhc?si=lN2__K3HhmGUgHar\n…\n\n#CUTIESTREET #きゅーすと",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXjPZBuaIAAXyW5?format=jpg&name=small",
-        "https://pbs.twimg.com/media/HXjPZBua8AAxL4o?format=jpg&name=small"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123699407896113565",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123702927588204926",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T09:00:09.086Z",
-      "text": "パジャマ LINEスタンプ発売\n\nKAWAII LAB. 5グループのメンバーが\nパジャマ姿のイラストLINEスタンプになりました\n\nおはようからおやすみまで、\n毎日のトークをもっとかわいく彩るスタンプが勢ぞろい\n\n▼きゅーすとのスタンプGETはこちらから\n\nhttps://\nline.me/S/sticker/3801\n6818\n…\n\nさらに…",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXjSW9KaoAAtp0g?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HXjSW9FbAAAUQnP?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HXjSW9CbcAAwUSk?format=jpg&name=900x900"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123702927588204926",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123717993498620289",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T10:00:01.079Z",
-      "text": "大特典会 in 北海道 当日販売決定 & 衣装解禁\n\n11/23(月・祝)\n『大特典会 in 北海道』\nアクセスサッポロ\n\n┈┈┈┈┈┈\n1~3部→チェック衣装\n4~6部→メレンゲ衣装\n┈┈┈┈┈┈\n\n当日販売は、2部／4部／5部のみが対象です\n\n販売開始：9:00〜",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXju7LIaUAAthI9?format=jpg&name=small",
-        "https://pbs.twimg.com/media/HXju7LFbQAA4fLl?format=jpg&name=small"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123717993498620289",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123733094033506417",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T11:00:01.327Z",
-      "text": "アリーナツアー愛知公演DAY-2 グッズ会場受取受付スタート\n\n11/29(日)\n CUTIE STREET \nJAPAN ARENA TOUR 2026 -AUTUMN- \n『CUTIE LAND』 \nIGアリーナ\n\n本日20:00より\n愛知公演DAY-2 の会場受取(事前決済)受付が開始\n\n▼グッズ詳細(当日販売時間/一覧/事前決済受付など)",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HXfS4SqbsAAgWj2?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HXfS4TDa4AAqwln?format=jpg&name=900x900"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123733094033506417",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00"
-    },
-    {
-      "id": "2123744414678036607",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T11:45:00.379Z",
-      "text": "It's been about 2 years. Did you know I can do a cartwheel?\n\nStarring: Miyu Umeda\nFilmed by: Kana Itakura｢I'm looking forward to it (ace producer)｣\n\n#お姉さん化計画は順調です\n#CUTIESTREET #きゅーすと",
+      "created_at": "2026-12-06T23:00:00.622Z",
+      "text": "【A wish】Stay innocent just the way you are, forever.\n\n#いたますの日常\n\n▼MV climbing the trending charts \n\nhttps://\nyoutu.be/cehi0vYK9hQ\n\n#PARTYTIME \n#CUTIESTREET #きゅーすと",
       "type": "post",
       "pinned": false,
       "images": [],
       "has_video": true,
       "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123744414678036607",
-      "first_seen_at": "2026-11-20T22:50:23.624106+09:00",
-      "last_changed_at": "2026-11-21T07:21:00.291547+09:00"
+      "url": "https://x.com/CUTIE_STREET_/status/2129712490858623468",
+      "first_seen_at": "2026-12-08T20:33:01.677715+09:00"
     },
     {
-      "id": "2123787050419982608",
+      "id": "2129742690011254824",
       "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T14:34:25.532Z",
-      "text": "Thank you for #さんまのまんま\n\n11/20 (Fri)\nKansai TV’s “Sanma no Manma: Fall Sanma Is in the Mood to Chat Special”\n\nThank you for my first appearance with Sanma Akashiya\nWhat did you think of the fun banter between Sanma and Kyuusuto\n\nEnjoy it as many times as you like",
+      "created_at": "2026-12-07T01:00:00.661Z",
+      "text": "【Maker's Mark】\n\n#佐野愛花 is a grown woman, so\nshe can do more than just sports—she can dip, too\n(I gave one to a lighting crew member as a gift)\n\nBy the way, #梅田みゆ\ntook one she made herself home for her dad (#きゅーすとこぼれ話 Filial Piety Edition)\n\n#コンフェス",
       "type": "post",
       "pinned": false,
+      "images": [],
+      "has_video": true,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2129742690011254824",
+      "first_seen_at": "2026-12-08T20:33:01.677715+09:00"
+    },
+    {
+      "id": "2129772889322700844",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-07T03:00:00.738Z",
+      "text": "【Training】Tongue Twister Challenge②\n\nYou watching, over there\nYou're laughing, but can you do it?Poko\n\nAika SanoRisa Furusawa\nAyano MasudaMiyu Umeda\n\n▼TV CM\n\nhttps://\nyoutu.be/fhhOdtR74Ck?si\n=ruo_AoS6LkAj7G4M\n…\n\n▼Special Website\n\nhttps://\ndaihatsu.co.jp/lineup/taft/sp\necial/\n…\n\n#ダイハツ #タフト\n#CUTIESTREET",
+      "type": "post",
+      "pinned": false,
+      "images": [],
+      "has_video": true,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2129772889322700844",
+      "first_seen_at": "2026-12-08T20:33:01.677715+09:00"
+    },
+    {
+      "id": "2129795538648281539",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-07T04:30:00.758Z",
+      "text": "#CUTIELAND Afterglow\n\n#CUTIESTREET #きゅーすと",
+      "type": "post",
+      "pinned": false,
+      "images": [],
+      "has_video": true,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2129795538648281539",
+      "first_seen_at": "2026-12-08T20:33:01.677715+09:00"
+    },
+    {
+      "id": "2129818193589887442",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-07T06:00:02.117Z",
+      "text": "【Ends today】Christmas Online Fan Event — Round 1 Lottery Entry Open\n\n12/17 (Thu) from 12:30\n“CUTIE STREET Christmas Online Fan Event”\n@ CUTIE STREET YouTube\n\nBe sure to check out the Christmas-themed bingo too\n\n▼Details and tickets\n\nhttps://\nsukisuki-shop.com/goods/65000000\n05951\n…　\nEntry",
+      "type": "quote",
+      "pinned": false,
       "images": [
-        "https://pbs.twimg.com/media/HXjpzuDasAE6NWP?format=jpg&name=medium"
+        "https://pbs.twimg.com/media/HY2K7rHbwAAVBjT?format=jpg&name=medium"
       ],
       "has_video": false,
       "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123787050419982608",
-      "first_seen_at": "2026-11-21T07:21:00.291547+09:00"
+      "url": "https://x.com/CUTIE_STREET_/status/2129818193589887442",
+      "first_seen_at": "2026-12-08T20:33:01.677715+09:00"
     },
     {
-      "id": "2123793498985943234",
+      "id": "2129833536953721131",
       "author": "CUTIE_STREET_",
-      "created_at": "2026-11-20T15:00:02.990Z",
-      "text": "【The 68th Japan Record Awards】\n\nCUTIE STREET\n\nWe have received the 《Special International Music Award at the 68th Japan Record Awards》.\n\nFrom November 2025 onward,\n\n5 trips to South Korea in total, 4 solo concerts,\n\nand Korean-language versions of 4 songs released.\n\nUnder the",
+      "created_at": "2026-12-07T07:01:00.260Z",
+      "text": "【Tutorial】For those who want to shoot #PARTYTIME.\n\nHow to shoot\nResults\nWe’ll be giving these away for free in this post\n\nFilming assistance:\nAika Sano（）\nMiyu Umeda（）\nNagisa Manabe（）\n\n#CUTIESTREET #きゅーすと",
+      "type": "post",
+      "pinned": false,
+      "images": [],
+      "has_video": true,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2129833536953721131",
+      "first_seen_at": "2026-12-08T20:33:01.677715+09:00"
+    },
+    {
+      "id": "2129863502776967395",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-07T09:00:04.669Z",
+      "text": "【Collab】Just breathing makes you amazing\n\n#FRUITSZIPPER\nSuzuka Chinzei\nNoel Hayase\n\n#CUTIESTREET\nEru Kawamoto\nNagisa Manabe\n\n#ご褒美しよっ！\n#ふるっぱー #きゅーすと",
+      "type": "post",
+      "pinned": false,
+      "images": [],
+      "has_video": true,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2129863502776967395",
+      "first_seen_at": "2026-12-08T20:33:01.677715+09:00"
+    },
+    {
+      "id": "2129878596168642689",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-07T10:00:03.214Z",
+      "text": "Thank you, Budokan! Yakiniku PARTY\n\nTo celebrate the huge success of the\n《Nippon Budokan》 shows on\n8/25 (Tue) and 8/26 (Wed),\nwe feasted on yakiniku\n\nBehind-the-scenes stories from rehearsals \nMembers’ bias ranking  \n\n▼Watch the full 20-minute version on",
       "type": "post",
       "pinned": false,
       "images": [
-        "https://pbs.twimg.com/media/HXk1u1SaAAALHBm?format=jpg&name=900x900"
+        "https://pbs.twimg.com/media/HY7YZ45aoAEYt1P?format=jpg&name=medium"
       ],
       "has_video": false,
       "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2123793498985943234",
-      "first_seen_at": "2026-11-21T07:21:00.291547+09:00"
+      "url": "https://x.com/CUTIE_STREET_/status/2129878596168642689",
+      "first_seen_at": "2026-12-08T20:33:01.677715+09:00"
+    },
+    {
+      "id": "2129901237210632614",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-07T11:30:01.259Z",
+      "text": "Make me dance in the storm, sorry ♪(That rhythm)\n\n▼Music Video\n\nhttps://\nyoutu.be/cehi0vYK9hQ\n\n#それはほんとにごめん\n#PARTYTIME \n#CUTIESTREET #きゅーすと",
+      "type": "post",
+      "pinned": false,
+      "images": [],
+      "has_video": true,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2129901237210632614",
+      "first_seen_at": "2026-12-08T20:33:01.677715+09:00"
+    },
+    {
+      "id": "2129923886074708246",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-07T13:00:01.169Z",
+      "text": "【Vlog】大阪 大特典会 11分\n\nオリコンデイリー1位\n\n大阪でもたくさんありがとう\n\nみんなもあったかくして動画を観てね\n\n▼(冒頭以外は)ほっこり𝐅𝐢𝐥𝐦\n\nhttps://\nyoutu.be/NHaJOMrmK38\n\n▼アルバムご購入\n\nhttps://\nlnk.to/CS_CUTIELAND_CD\n\nりさあい\nかなあや\nえみみゆ\nなぎぱる",
+      "type": "post",
+      "pinned": false,
+      "images": [],
+      "has_video": true,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2129923886074708246",
+      "first_seen_at": "2026-12-08T20:33:01.677715+09:00"
     }
   ]
 }

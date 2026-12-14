@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "CUTIE_STREET_",
-  "updated_at": "2026-12-14T22:42:29.681502+09:00",
+  "updated_at": "2026-12-15T07:20:57.962154+09:00",
   "tweets": {
     "2088071287516344341": {
       "id": "2088071287516344341",
@@ -13102,6 +13102,19 @@
       "videos": [],
       "url": "https://x.com/CUTIE_STREET_/status/2131154482499325993",
       "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    "2132596497032048730": {
+      "id": "2132596497032048730",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-14T22:00:01.276Z",
+      "text": "『Error404♡』\n\nLyrics：すぅ(SILENT SIREN)\nCompose：クボナオキ(M-AG)\nArrange：クボナオキ(M-AG)\nChoreography：SACO MAKITA\nDirector:Aimi(koe Inc.)\nProducer:Hitoshi Sugai(koe Inc./tAo Inc.)\n\n#CUTIESTREET #きゅーすと",
+      "type": "post",
+      "pinned": false,
+      "images": [],
+      "has_video": true,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2132596497032048730",
+      "first_seen_at": "2026-12-15T07:20:57.962154+09:00"
     }
   }
 }

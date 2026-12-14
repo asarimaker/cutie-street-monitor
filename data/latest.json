@@ -2,158 +2,323 @@
   "schema_version": 1,
   "account": "CUTIE_STREET_",
   "status": "success",
-  "generated_at": "2026-12-11T00:13:32.521602+09:00",
-  "window_start": "2026-12-09T07:00:00+09:00",
-  "window_end": "2026-12-10T07:00:00+09:00",
+  "generated_at": "2026-12-14T22:42:29.681502+09:00",
+  "window_start": "2026-12-13T07:00:00+09:00",
+  "window_end": "2026-12-14T07:00:00+09:00",
   "source": "rolling_playwright_public_profile_snapshots",
-  "count": 10,
+  "count": 21,
   "warnings": [],
   "tweets": [
     {
-      "id": "2130437269970661600",
+      "id": "2131903200450253139",
       "author": "CUTIE_STREET_",
-      "created_at": "2026-12-08T23:00:01.428Z",
-      "text": "【On sale until today】Arena Tour & Birthday Merch Online Sale\n\n《Tour Merch》\nCUTIE STREET\nJAPAN ARENA TOUR 2026 -AUTUMN-\n“CUTIE LAND”\n\n《Birthday Merch》\nMiyu Umeda　Risa Furusawa\nKana Itakura　Aika Sano\n\nNow available…\nBirthday outfit acrylic stands and photo",
+      "created_at": "2026-12-13T00:05:06.490Z",
+      "text": "【本日開催】KAWAII LAB. Christmas SESSION 2026 Day2\n\n12/13(日)\n『KAWAII LAB. Christmas SESSION 2026 Day2』\n有明アリーナ\n開場 14:00 / 開演 16:00\n\n▼特別抽選会\n\nhttps://\nkawaiilab.asobisystem.com/news/detail/99\n383\n…\n販売時間：10:30~(予定)\n\n▼物販\n\nhttps://\ncutiestreet.asobisystem.com/news/detail/98\n789\n… \n会場受取時間10:30〜14:00",
+      "type": "post",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZYKpHeaUAAASM_?format=jpg&name=small",
+        "https://pbs.twimg.com/media/HZYKpHoaQAA5PLW?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HZYKpHmbQAAw0TI?format=jpg&name=small",
+        "https://pbs.twimg.com/media/HZYKpHebAAAP7br?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HZYKpHlbMAA6zz6?format=jpg&name=small",
+        "https://pbs.twimg.com/media/HZYKpHfboAAa5Q-?format=jpg&name=small"
+      ],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2131903200450253139",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2131905727509999770",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T00:15:08.988Z",
+      "text": "Episode 37 #きゅーラジ \n\nEvery Sunday, 21:30–21:55\nTOKYO FM “CUTIE STREET♡\nKAWAII MAKER Radio”\n\nFor episode 37\n#板倉可奈 and #川本笑瑠 are back\nto host, just like last week\n\n▼Be sure to tune in\n\nhttps://\nradiko.jp/share/?sid=FMT\n&t=20261213213000\n…\n\n▼Send us your messages",
+      "type": "post",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZYM80oaQAAolvG?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2131905727509999770",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2131924701236867568",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T01:30:32.677Z",
+      "text": "KAWAII LAB. Christmas Outfits 2026\n\n╭────── ⋅𖥔⋅ ──────╮\n\n〖Risa Furusawa〗\n\nInstagram：\nhttps://\ninstagram.com/fuuuuu_ri?hvrq\n=ZDMxcXUxaDh2dXZ0\n…\nTikTok：\nhttps://\ntiktok.com/@fuuuuu_ri?_r=\n1&_t=ZS-9CBE9k7HUwL\n…\n\n╰────── ⋅𖥔⋅ ──────╯\n\n Listen to CUTIE STREET\n\n\nhttps://\nkawaii-lab.lnk.to/CUTIESTREET_co\nmplete_playlist\n…",
+      "type": "post",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZYeNw8agAA9Gt1?format=jpg&name=900x900"
+      ],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2131924701236867568",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2131940044722274427",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T02:31:30.849Z",
+      "text": "KAWAII LAB. Christmas Outfits 2026\n\n╭────── ⋅𖥔⋅ ──────╮\n\n〖Aika Sano〗\n\nInstagram：\nhttps://\ninstagram.com/aika.sano_offi\ncial?jplx=d3UxcXNodjk5aHkw\n…\nTikTok：\nhttps://\ntiktok.com/@aika_sano_?_r\n=1&_t=ZS-9CBJhlqMVlp\n…\n\n╰────── ⋅𖥔⋅ ──────╯\n\n Listen to CUTIE STREET songs\n\n\nhttps://\nkawaii-lab.lnk.to/CUTIESTREET_co\nmplete_playlist\n…",
+      "type": "post",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZYsKaYbMAAep5V?format=jpg&name=900x900"
+      ],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2131940044722274427",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2131947225571868794",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T03:00:02.897Z",
+      "text": "Risa Furusawa Birthday Online Fan Event — Second Bingo Sales Now Open\n\nStarting 12/15 (Tue) at 15:00\n“Risa Furusawa Birthday Online Fan Event”\n@ CUTIE STREET YouTube\n\n▼Details here\n\nhttps://\nsukisuki-shop.com/goods/65000000\n05988\n…\nSales period: Until 12/15 (Tue) at 15:00\n\n▼《65 winners》 in",
+      "type": "post",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZYyZ8PbMAE4EJs?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2131947225571868794",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2131954896920551655",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T03:30:31.889Z",
+      "text": "KAWAII LAB. Christmas Outfits 2026\n\n╭────── ⋅𖥔⋅ ──────╮\n\n〖Kana Itakura〗\n\nInstagram：\nhttps://\ninstagram.com/kana.sii.i?gwp\nx=c2R3aXcwaGQxbGVp\n…\nTikTok：\nhttps://\ntiktok.com/@kana.sii.i?_r\n=1&_t=ZS-9CBK3LXLHc6\n…\n\n╰────── ⋅𖥔⋅ ──────╯\n\n Listen to CUTIE STREET songs\n\n\nhttps://\nkawaii-lab.lnk.to/CUTIESTREET_co\nmplete_playlist\n…",
+      "type": "post",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZY5rVvakAASvdO?format=jpg&name=900x900"
+      ],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2131954896920551655",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2131962338488303959",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T04:00:06.097Z",
+      "text": "KAWAII LAB. Christmas Outfits 2026\n\n╭────── ⋅𖥔⋅ ──────╮\n\n〖Ayano Masuda〗\n\nInstagram：\nhttps://\ninstagram.com/m_ayano26?knvt\n=c2d5dnQyZTE5aWJ0\n…\nTikTok：\nhttps://\ntiktok.com/@m_ayano26?_r=\n1&_t=ZS-9CBKxaORblZ\n…\n\n╰────── ⋅𖥔⋅ ──────╯\n\n Listen to CUTIE STREET songs\n\n\nhttps://\nkawaii-lab.lnk.to/CUTIESTREET_co\nmplete_playlist\n…",
+      "type": "post",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZZAcgzbYAETWrY?format=jpg&name=900x900"
+      ],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2131962338488303959",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2131969954018714033",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T04:30:21.781Z",
+      "text": "KAWAII LAB. Christmas Outfits 2026\n\n╭────── ⋅𖥔⋅ ──────╮\n\n〖Eru Kawamoto〗\n\nInstagram：\nhttps://\ninstagram.com/_emiru._?knvt=\nZnEwczF0N3l3c3Ni\n…\nTikTok：\nhttps://\ntiktok.com/@_emiru._?_r=1\n&_t=ZS-9CBMFabNZaO\n…\n\n╰────── ⋅𖥔⋅ ──────╯\n\n Listen to CUTIE STREET songs\n\n\nhttps://\nkawaii-lab.lnk.to/CUTIESTREET_co\nmplete_playlist\n…",
+      "type": "post",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZZHXkBbwAAEG7X?format=jpg&name=900x900"
+      ],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2131969954018714033",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2131977629599203743",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T05:00:51.782Z",
+      "text": "KAWAII LAB. Christmas Outfits 2026\n\n╭────── ⋅𖥔⋅ ──────╮\n\n〖Miyu Umeda〗\n\nInstagram：\nhttps://\ninstagram.com/miyu_.0913?fqn\nt=czh4YW1uZHh1b2N3\n…\nTikTok：\nhttps://\ntiktok.com/@miyu_ume?_r=1\n&_t=ZS-9CBMer1JmlC\n…\n\n╰────── ⋅𖥔⋅ ──────╯\n\n Listen to CUTIE STREET songs\n\n\nhttps://\nkawaii-lab.lnk.to/CUTIESTREET_co\nmplete_playlist\n…",
+      "type": "post",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZZOWLJbUAE6_Gx?format=jpg&name=900x900"
+      ],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2131977629599203743",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2131993025740173690",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T06:02:02.508Z",
+      "text": "KAWAII LAB. Christmas Outfits 2026\n\n╭────── ⋅𖥔⋅ ──────╮\n\n〖Haruka Sakuraba〗\n\nInstagram：\nhttps://\ninstagram.com/pa___.ru?evlk=\nMWIzbXlwdWh4bHE5dw==\n…\nTikTok：\nhttps://\ntiktok.com/@sakuraba_haru\nka?_r=1&_t=ZS-9CBQQcxZtz7\n…\n\n╰────── ⋅𖥔⋅ ──────╯\n\n Listen to CUTIE STREET songs\n\n\nhttps://\nkawaii-lab.lnk.to/CUTIESTREET_co\nmplete_playlist\n…",
+      "type": "post",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZZcWunakAAr1ds?format=jpg&name=900x900"
+      ],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2131993025740173690",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2132004402009637053",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T06:47:14.822Z",
+      "text": "Please give me 1,000 yen.",
+      "type": "post",
+      "pinned": false,
+      "images": [],
+      "has_video": true,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2132004402009637053",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2132034628831916515",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T08:47:21.458Z",
+      "text": "【Huh?】I'm actually a reindeer♡\n\n#カワラボ",
+      "type": "post",
+      "pinned": false,
+      "images": [],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2132034628831916515",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2132049847469629667",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T09:47:49.864Z",
+      "text": "【What day is it today】Ariake DAY 2\n\nChristmas SESSION\nThank you so much\n\n2-day setlist\nYumemiru Prima Donna\nDisco Mutant!\nCute na Kyutai\nLove Training\nError404♡\nPARTY TIME\nFruits Basket (cover)\nIsn't Being Cute Enough? (Xmas HOLIDAY ver)\nCute na",
       "type": "quote",
       "pinned": false,
       "images": [
-        "https://pbs.twimg.com/media/HYVcIlIbEAAVIUG?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HYVcIlLaYAAeeyQ?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HYVcIlUbEAAXp3G?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HYVcIlYaEAAYDS8?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HYVcIlUaAAAueHL?format=jpg&name=900x900"
+        "https://pbs.twimg.com/media/HZaQCHLawAAEyZS?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HZVYmK3bwAAbgF6?format=jpg&name=360x360"
       ],
       "has_video": false,
       "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2130437269970661600",
-      "first_seen_at": "2026-12-11T00:13:32.521602+09:00"
+      "url": "https://x.com/CUTIE_STREET_/status/2132049847469629667",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
     },
     {
-      "id": "2130467464722907452",
+      "id": "2132051953660432853",
       "author": "CUTIE_STREET_",
-      "created_at": "2026-12-09T01:00:00.418Z",
-      "text": "【Airing Today】#エムオン MV Special Broadcast\n\n12/9 (Wed) 22:00–22:30\n“MUSIC ON! TV”\n\nThe original music video special that aired on 12/3 (Thu) is back on air! \n\n《Airing List》\nI'll Praise You!\nError404♡\nCute Q-tai\nNice, Right?\nDreaming Prima Donna\nIsn't",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HZA6WCJaYAAJLTe?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2130467464722907452",
-      "first_seen_at": "2026-12-11T00:13:32.521602+09:00"
-    },
-    {
-      "id": "2130490112995942417",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-12-09T02:30:00.187Z",
-      "text": "Mr. Sakuraba has learned the basics of comedy\n\n▼Time for a reward!\n\nhttps://\nyoutu.be/4P1atWgZfAg\n\n#休憩中\n#ダチョウ倶楽部\n#CUTIESTREET #きゅーすと",
+      "created_at": "2026-12-13T09:56:12.019Z",
+      "text": "Quick update.\n\n#飴と道サスペンス⑫\n#CUTIESTREET #きゅーすと",
       "type": "post",
       "pinned": false,
       "images": [],
       "has_video": true,
       "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2130490112995942417",
-      "first_seen_at": "2026-12-11T00:13:32.521602+09:00"
+      "url": "https://x.com/CUTIE_STREET_/status/2132051953660432853",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
     },
     {
-      "id": "2130512769111687182",
+      "id": "2132065765532856384",
       "author": "CUTIE_STREET_",
-      "created_at": "2026-12-09T04:00:01.826Z",
-      "text": "Confirmed to appear at #TGCしずおか \n\n1/9 (Sat)\n“SDGs Promotion TGC Shizuoka 2027”\n Twin Messe Shizuoka, North Building, Main Exhibition Hall\n\nCUTIE STREET\nWe’ve confirmed that we’ll be performing as a group\n\nKana Itakura and Nagisa Manabe\nwill also be appearing",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HZDzP54bsAA_ZDP?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2130512769111687182",
-      "first_seen_at": "2026-12-11T00:13:32.521602+09:00"
-    },
-    {
-      "id": "2130534951561126154",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-12-09T05:28:10.534Z",
-      "text": "【Casual callout】Someone to warm up Emimi\n\nEru Kawamoto (looks cold)\n\n▼Music Video\n\nhttps://\nyoutu.be/cehi0vYK9hQ\n\n#PARTYTIME \n#ちっちゃくなってたちいさいのに\n#CUTIESTREET #きゅーすと",
-      "type": "post",
-      "pinned": false,
-      "images": [
-        "https://pbs.twimg.com/media/HZCObZQakAADlPU?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2130534951561126154",
-      "first_seen_at": "2026-12-11T00:13:32.521602+09:00"
-    },
-    {
-      "id": "2130560577449955450",
-      "author": "CUTIE_STREET_",
-      "created_at": "2026-12-09T07:10:00.222Z",
-      "text": "Miso sweets",
+      "created_at": "2026-12-13T10:51:05.026Z",
+      "text": "Cover LIVE video released\n\nKAWAII LAB. song swap\n\nFRUITS ZIPPER\n“Fruit Basket”\n\nby #CUTIESTREET\n\n▼Watch the full video on 𝐘𝐨𝐮𝐓𝐮𝐛𝐞\n\nhttps://\nyoutu.be/-cHVQtEZqeU\n\nVocal assignment chart\nRisa Furusawa  Noel Hayase\nAika Sano  Amane Tsukiasu\nAyano",
       "type": "post",
       "pinned": false,
       "images": [],
       "has_video": true,
       "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2130560577449955450",
-      "first_seen_at": "2026-12-11T00:13:32.521602+09:00"
+      "url": "https://x.com/CUTIE_STREET_/status/2132065765532856384",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
     },
     {
-      "id": "2130588284740931661",
+      "id": "2132074421343146451",
       "author": "CUTIE_STREET_",
-      "created_at": "2026-12-09T09:00:06.155Z",
-      "text": "#カワコレTGC Shizuoka general admission tickets now on sale, first come, first served\n\n1/10 (Sun)\n“KAWAII LAB. COLLECTION SHIZUOKA 2027 produced by TGC”\nTwin Messe Shizuoka, North Building Main Exhibition Hall\nDoors open 12:00 / Show starts 14:00\n\n▼Tickets here",
+      "created_at": "2026-12-13T11:25:28.732Z",
+      "text": "【Kawalab 5th Anniversary Tour Tickets Now on Sale】\n\nhttps://\nt.pia.jp/pia/ticketInfo\nrmation.do?lotRlsCd=44981\n…\n\n1/30 (Sat), 1/31 (Sun)\nMiyagi Sekisui Heim Super Arena\n\n2/13 (Sat), 2/14 (Sun)\nKanagawa K Arena Yokohama\n\n2/20 (Sat), 2/21 (Sun)\nAichi IG Arena\n\n3/20 (Sat), 3/21 (Sun)\nHyogo GLION ARENA KOBE",
       "type": "post",
       "pinned": false,
       "images": [],
       "has_video": false,
       "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2130588284740931661",
-      "first_seen_at": "2026-12-11T00:13:32.521602+09:00"
+      "url": "https://x.com/CUTIE_STREET_/status/2132074421343146451",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
     },
     {
-      "id": "2130606638809936064",
+      "id": "2132077423873216725",
       "author": "CUTIE_STREET_",
-      "created_at": "2026-12-09T10:13:02.106Z",
-      "text": "【Notice of Rescheduled Livestreams】\n\n・Scheduled to begin around 13:00 on Thursday, 12/10\nOnline Autograph Session held on Friday, 11/20\nAika Sano\n\n・Scheduled to begin around 14:30 on Thursday, 12/10\nOnline Autograph Session held on Wednesday, 12/2\nAika SanoKana",
-      "type": "post",
+      "created_at": "2026-12-13T11:37:24.591Z",
+      "text": "Ahh, (today’s super-cute) dangerous women\n\nAiparu (Santa’s senior and junior)\nItamasu (wow, it’s snowing♩)\nUmenabe (the star on top of the tree)\nVitamin C (reindeer and vitamin C)\n\n#CUTIESTREET #きゅーすと\n\nPhoto by \n@yoshimoriyuna\n\n\n(※Regarding last night’s",
+      "type": "quote",
       "pinned": false,
       "images": [
-        "https://pbs.twimg.com/media/HZFvca_aUAAnJkG?format=jpg&name=medium",
-        "https://pbs.twimg.com/media/HZFvcbKa8AAQpWi?format=jpg&name=medium",
-        "https://pbs.twimg.com/media/HZFvcbDakAAHhQ0?format=jpg&name=medium"
+        "https://pbs.twimg.com/media/HZapG78bAAAJZ0S?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HZapG79aYAE9EgJ?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HZapG7_awAEIo3F?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HZapG78aoAEG8YG?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HZVoCh0bAAAG31i?format=jpg&name=360x360"
       ],
       "has_video": false,
       "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2130606638809936064",
-      "first_seen_at": "2026-12-11T00:13:32.521602+09:00"
+      "url": "https://x.com/CUTIE_STREET_/status/2132077423873216725",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
     },
     {
-      "id": "2130625809723641875",
+      "id": "2132088511906173103",
       "author": "CUTIE_STREET_",
-      "created_at": "2026-12-09T11:29:12.808Z",
-      "text": "NEON\n\nNagisa Manabe Kana Itakura\n\n\nhttps://\nvt.tiktok.com/ZSGdXvCvn/\n\n#NEON #A2OLITE\n#CUTIESTREET #きゅーすと",
+      "created_at": "2026-12-13T12:21:28.184Z",
+      "text": "KAWAII LAB. Christmas Outfits 2026\n\n╭────── ⋅𖥔⋅ ──────╮\n\n〖Nagi Saki Manabe〗\n\nInstagram：\nhttps://\ninstagram.com/nagisa_manabe?\ndmpr=MTU0bXIxNHluY29jNw==\n…\nTikTok：\nhttps://\ntiktok.com/@nagisa_manabe\n?_r=1&_t=ZS-9CBMzrcq2qq\n…\n\n╰────── ⋅𖥔⋅ ──────╯\n\n Listen to CUTIE STREET songs\n\n\nhttps://\nkawaii-lab.lnk.to/CUTIESTREET_co\nmplete_playlist\n…",
+      "type": "post",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZazMsBakAEFbxT?format=jpg&name=900x900"
+      ],
+      "has_video": false,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2132088511906173103",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2132096411521163344",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T12:52:51.599Z",
+      "text": "【Revealed today】We look forward to your press release\n\n#ﾊｲｯ",
       "type": "post",
       "pinned": false,
       "images": [],
       "has_video": true,
       "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2130625809723641875",
-      "first_seen_at": "2026-12-11T00:13:32.521602+09:00"
+      "url": "https://x.com/CUTIE_STREET_/status/2132096411521163344",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
     },
     {
-      "id": "2130657466182766633",
+      "id": "2132107214081171516",
       "author": "CUTIE_STREET_",
-      "created_at": "2026-12-09T13:35:00.296Z",
-      "text": "【Handsome boy】I'm so sorry for the storm (the nth time)\n\n#まえがみそれはいのち \n#PARTYTIME\n#CUTIESTREET #きゅーすと",
+      "created_at": "2026-12-13T13:35:47.130Z",
+      "text": "I made 8 parfaits \n\nAika SanoEru Kawamoto\nRisa FurusawaNagisa Manabe\nAyano MasudaKana Itakura\nMiyu UmedaHaruka Sakuraba\n\n▼Cover LIVE video\n\nhttps://\nyoutu.be/-cHVQtEZqeU\n\n#フルーツバスケット\n#CUTIESTREET #きゅーすと\n#FRUITSZIPPER #ふるっぱー",
       "type": "post",
       "pinned": false,
       "images": [],
       "has_video": true,
       "videos": [],
-      "url": "https://x.com/CUTIE_STREET_/status/2130657466182766633",
-      "first_seen_at": "2026-12-11T00:13:32.521602+09:00"
+      "url": "https://x.com/CUTIE_STREET_/status/2132107214081171516",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
+    },
+    {
+      "id": "2132219011546955994",
+      "author": "CUTIE_STREET_",
+      "created_at": "2026-12-13T21:00:01.723Z",
+      "text": "Behind the scenes  #きゅーすと",
+      "type": "quote",
+      "pinned": false,
+      "images": [
+        "https://pbs.twimg.com/media/HZapG78bAAAJZ0S?format=jpg&name=360x360"
+      ],
+      "has_video": true,
+      "videos": [],
+      "url": "https://x.com/CUTIE_STREET_/status/2132219011546955994",
+      "first_seen_at": "2026-12-14T22:42:29.681502+09:00"
     }
   ]
 }
